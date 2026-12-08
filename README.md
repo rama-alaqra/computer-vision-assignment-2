@@ -1,4 +1,4 @@
-# ENCS5343-Computer-Vision-Assignment-2
+# Computer Vision Assignment 2 (ENCS5343)
 ENCS5343 - Computer Vision Assignment#2
 ![image](https://github.com/Rama1972001/ENCS5343-Computer-Vision-Assignment-2/assets/110572038/b15c3d46-012b-4164-8220-faf2c1888bae)
 
